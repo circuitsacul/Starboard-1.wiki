@@ -1,23 +1,10 @@
-# StarBot
-StarBot is a free, advanced, and highly-customizable starboard bot. This documentation gives you a quick start to using the bot, as well as listing all the available commands. If you see a problem, please let me know. You can use the bots `suggest` command, or you can join the support server. My discord username is `@CircuitSacul#5585`.
+# Starboard Wiki
 
-[Invite StarBot to your server](https://discord.com/api/oauth2/authorize?client_id=700796664276844612&permissions=117824&scope=bot)
+[Invite Starboard to your server](https://discord.com/api/oauth2/authorize?client_id=745642023964639333&permissions=379968&scope=bot)
 
 [Join the support server](https://discord.gg/3gK8mSA)
 
-## Bot Features:
- - Supports multiple starboards
- - Supports multiple normal and custom emojis for *each* starboard
- - Has default settings and per-starboard settings
- - Image-only channels
- - Auto-star channels
- - Server leaderboard
- - User stats
- - Completely free
-
-(I plan to bring many more features, such as role awards, advanced whitelisting and blacklisting, etc. If you have any suggestions for what features you would like to see, you can use the `suggest <suggestion>` command.)
-
-## How to Read This:
+## How to Read This Wiki:
 Some things you should know before reading the docs:
  - Don't actually type `<, >, [, ]`
  - Words found inside of these symbols (`[argument]]` or `<argument>`) are called arguments.
