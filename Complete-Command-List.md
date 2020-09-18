@@ -5,6 +5,8 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!add <channel>`: Add a new starboard
  - `sb!remove <channel>`: Remove starboard
  - `sb!starboards`: List all your current starboard.
+
+### Starboard Settings
  - `sb!settings <channel>`: View settings for a specific starboard.
  - `sb!addEmoji <channel> <emoji>`: Add an emoji to a starboard. Usually :star:.
  - `sb!removeEmoji <channel> <emoji>`: Remove an emoji from a starboard.
