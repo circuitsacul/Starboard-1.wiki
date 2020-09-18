@@ -1,7 +1,5 @@
 # Starboard Wiki
 
-This bot is still being developed, and is not going to be online a lot. In addition, I wipe the database frequently during development.
-
 [Invite Starboard to your server](https://discord.com/api/oauth2/authorize?client_id=745642023964639333&permissions=379968&scope=bot)
 
 [Join the support server](https://discord.gg/3gK8mSA)
