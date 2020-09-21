@@ -13,6 +13,7 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!requiredStars <channel> <number>`: How many reactions are needed before a message appears on the starboard. Defaults to 3.
  - `sb!requiredToLose <channel> <number>`: How *few* reactions before the message is *removed* from the starboard. Defaults to 0.
  - `sb!botsOnStarboard <channel> <true|false>`: Whether or not to allow bot messages on the starboard. Defaults to True.
+ - `sb!botsReact <channel> <true|false>`: Wether or not to allow bot's reactions (or stars) to count towards the message points. Defaults to False.
  - `sb!linkDeletes <channel> <true|false>`: Whether or not to delete the starboard message if the original was deleted. Defaults to False.
  - `sb!linkEdits <channel> <true|false>`: Whether or not to update starboard messages if the original was edited. Defaults to True.
 
