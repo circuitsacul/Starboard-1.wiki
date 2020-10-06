@@ -1,0 +1,2 @@
+# Table of Contents:
+ - [Complete Command List](https://github.com/CircuitsBots/Starboard/wiki/Complete-Command-List)
