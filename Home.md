@@ -17,3 +17,5 @@ Some things you should know before reading the docs:
    - commandName: Command description `commandName <how> <to> <use>` `cn <h> <t> <u>`
 
 Here is an example command: Say you wanted to make the bot repeat the word "hello" 10 times. The command to do this is `!repeat <word> [number_of_times=1]`. You would type `!repeat hello 10`. Notice how one of the arguments is inside of the `</>`, while another is inside of the `[/]`? The ones inside the square brackets are `optional arguments`. They have a default value, so you don't always have to type it out. For example, typing `!repeat hello` would repeat the word 1 time, because the default value for `number_of_times` is 1. The other argument, inside of the `</>`, is a required argument. If you don't set it, it will raise an error.
+
+### Next: [Complete Command List](https://github.com/CircuitsBots/Starboard/wiki/Complete-Command-List)
