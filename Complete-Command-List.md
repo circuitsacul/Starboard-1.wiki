@@ -25,4 +25,4 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!trash <messageId>`: Trashing a message prevents it from appearing on starboards or receiving new points. It also hides any messages already on the starboard from this message.
  - `sb!untrash <messageId>`: Undoes `sb!trash`
 
-### [Back Home](https://gihub.com/CircuitsBots/Starboard/wiki)
+### [Back Home](https://github.com/CircuitsBots/Starboard/wiki)
