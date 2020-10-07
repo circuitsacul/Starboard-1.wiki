@@ -13,7 +13,6 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!requiredStars <channel> <number>`: How many reactions are needed before a message appears on the starboard. Defaults to 3.
  - `sb!requiredToLose <channel> <number>`: How *few* reactions before the message is *removed* from the starboard. Defaults to 0.
  - `sb!botsOnStarboard <channel> <true|false>`: Whether or not to allow bot messages on the starboard. Defaults to True.
- - `sb!botsReact <channel> <true|false>`: Wether or not to allow bot's reactions (or stars) to count towards the message points. Defaults to False.
  - `sb!linkDeletes <channel> <true|false>`: Whether or not to delete the starboard message if the original was deleted. Defaults to False.
  - `sb!linkEdits <channel> <true|false>`: Whether or not to update starboard messages if the original was edited. Defaults to True.
 
@@ -24,5 +23,17 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!frozen`: View list of all frozen messages
  - `sb!trash <messageId>`: Trashing a message prevents it from appearing on starboards or receiving new points. It also hides any messages already on the starboard from this message.
  - `sb!untrash <messageId>`: Undoes `sb!trash`
+
+### Levels
+ - `sb!rank [user]`: View the current rank and stats of a user
+ - `sb!leaderboard`: View the server's leaderboard
+ - `sb!reset <user>`: Reset a users level and XP
+
+### Settings
+ - `sb!prefixes`: List current prefixes for the bot
+   - `sb!prefixes add <prefix>`: Add a prefix
+   - `sb!prefixes remove <prefix`: Remove a prefix
+ - `sb!profile`: View personal settings that take affect across all servers
+   - `sb!profile LevelUpMessages <true|false>` Wether or not to send you messages when you level up
 
 ### [Back Home](https://github.com/CircuitsBots/Starboard/wiki)
