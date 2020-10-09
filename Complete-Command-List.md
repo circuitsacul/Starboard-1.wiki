@@ -35,5 +35,3 @@ The following is a complete and up-to-date list of all Starboard commands.
    - `sb!prefixes remove <prefix`: Remove a prefix
  - `sb!profile`: View personal settings that take affect across all servers
    - `sb!profile LevelUpMessages <true|false>` Wether or not to send you messages when you level up
-
-### [Back Home](https://github.com/CircuitsBots/Starboard/wiki)
