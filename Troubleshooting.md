@@ -3,10 +3,10 @@ Note: The following is for troubleshooting usage of the bot and may not be helpf
 If anything here does not help, you can [join the support server](https://discord.gg/3gK8mSA)
 
 ## Starboard isn't responding
- - Please [check starboards permissions]()
+ - Please [check starboards permissions](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-permissions)
 
 ## Starboard isn't posting starred messages
- - Please [check starboards permissions]()
+ - Please [check starboards permissions](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-permissions)
  - Please [check the starboard settings]()
 
 ## Starboard isn't sending level up messages
