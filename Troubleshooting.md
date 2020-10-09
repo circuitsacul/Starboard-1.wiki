@@ -7,7 +7,7 @@ If anything here does not help, you can [join the support server](https://discor
 
 ## Starboard isn't posting starred messages
  - Please [check starboards permissions](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-permissions)
- - Please [check the starboard settings]()
+ - Please [check the starboard settings](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-starboard-settings)
 
 ## Starboard isn't sending level up messages
  - Run `[p]profile` to view your settings
