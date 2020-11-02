@@ -19,7 +19,7 @@ If anything here does not help, you can [join the support server](https://discor
 You can mention the bot in the channel and in the starboard, and it should respond if it responds, try running `[p]help`, and if nothing sends the bot doesn't have `EMBED LINKS` permission. If it doesn't respond, make sure the bot is online and can see the channel you mentioned it in.
 
 ### Checking Starboard Settings
- - run `[p]settings <starboard>` to view settings for a starboard
+ - run `[p]starboards <starboard>` to view settings for a starboard
  - Note the following things:
    - selfStar -- Whether or not you can star your own messages
    - botsOnStatboard -- Whether or not a bot's message can appear on the starboard
