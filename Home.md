@@ -1,5 +1,5 @@
 # Starboard Wiki
-[Click here for a demonstration](https://drive.google.com/file/d/1hIeeL8Y_PweQIovyAzsXJX4_-gZiqstU/view?usp=sharing)
+[Click here for a demonstration](https://drive.google.com/file/d/1fMx3cTMYGtpgWtW-ZrovJL3nOFBBQrzu/view?usp=sharing)
 
 [Invite Starboard to your server](https://discord.com/api/oauth2/authorize?client_id=745642023964639333&permissions=379968&scope=bot)
 
