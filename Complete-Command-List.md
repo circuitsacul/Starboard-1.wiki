@@ -13,7 +13,7 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!starboards botsOnStarboard <channel> <true|false>`: Whether or not to allow bot messages on the starboard. Defaults to True.
  - `sb!starboards linkDeletes <channel> <true|false>`: Whether or not to delete the starboard message if the original was deleted. Defaults to False.
  - `sb!starboards linkEdits <channel> <true|false>`: Whether or not to update starboard messages if the original was edited. Defaults to True.
- - `sb!starboards selfStar <channel> <true|false>`: Wether users are allowed to star their own messages
+ - `sb!starboards selfStar <channel> <true|false>`: Whether users are allowed to star their own messages
 
 ### AutoStar Channels
  - `sb!asc`: List all AutoStar Channels
