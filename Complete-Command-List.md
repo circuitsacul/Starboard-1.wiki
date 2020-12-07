@@ -28,6 +28,7 @@ The following is a complete and up-to-date list of all Starboard commands.
 
 ### Utility
  - `sb!force <messageId> [channel (default current)]`: Forces a message to all starboards, regardless of the number of reactions.
+ - `sb!unforce <messageId> [channel (default current)]`: Unforces a message from all starboards
  - `sb!freeze <messageId>`: Prevents the message from receiving any more points or losing any points.
  - `sb!unfreeze <messageId>`: Undoes `sb!feeze`
  - `sb!frozen`: View list of all frozen messages
