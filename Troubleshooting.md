@@ -9,10 +9,6 @@ If anything here does not help, you can [join the support server](https://discor
  - Please [check starboards permissions](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-permissions)
  - Please [check the starboard settings](https://github.com/CircuitsBots/Starboard/wiki/Troubleshooting#checking-starboard-settings)
 
-## Starboard isn't sending level up messages
- - Run `[p]profile` to view your settings
- - To enable LevelUpMessages, run `[p]profile lum True`
-
 ### Checking Permissions
  - Make sure the bot can see the channel you're messaging are starring in
  - Make sure the bot has permission to send messages and embed links in the starboard
