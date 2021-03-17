@@ -23,8 +23,8 @@ The following is a complete and up-to-date list of all Starboard commands.
  - `sb!asc addEmoji <channel> <emoji>`: Add an emoji for the bot to automatically react with
  - `sb!asc removeEmoji <channel> <emoji>`: Remove an emoji
  - `sb!asc minChars <channel> <value>`: Set the minimum required characters for messages
- - `sb!asc requireImage <channel> <true/false>`: Wether or not messages must have an image
- - `sb!asc deleteInvalid <channel> <true/false>`: Wether or not to delete messages that don't meet the requirements. If set to False, the bot will just ignore them.
+ - `sb!asc requireImage <channel> <true/false>`: Whether or not messages must have an image
+ - `sb!asc deleteInvalid <channel> <true/false>`: Whether or not to delete messages that don't meet the requirements. If set to False, the bot will just ignore them.
 
 ### Utility
  - `sb!force <messageId> [channel (default current)]`: Forces a message to all starboards, regardless of the number of reactions.
